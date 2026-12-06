@@ -9,4 +9,4 @@ WHERE
 GROUP BY 
     YEAR(YM)
 ORDER BY 
-    YEAR
+    YEAR;
